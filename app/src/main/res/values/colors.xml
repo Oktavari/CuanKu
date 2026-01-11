@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warna Brand CuanKu -->
+    <color name="primary_green">#2F9062</color>
+    <color name="primary_dark">#216346</color>
+    <color name="expense_red">#D32F2F</color> <!-- Merah Pengeluaran -->
+    <color name="income_green">#388E3C</color> <!-- Hijau Pemasukan -->
+    <color name="background_gray">#F5F5F5</color>
+</resources>
