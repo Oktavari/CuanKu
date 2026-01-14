@@ -21,6 +21,10 @@ Screenshots
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23495911-a3f2-4c1e-ae8d-26ae4a265f01" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ccd6f10a-d403-472c-ba0f-cde34316d4c0" />
 
+**SETELAH UPDATE**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/160c79a0-2b49-482a-aa50-a5324c9f3f6b" />
+
+
 Author
 Nama: OKTAV DWI ARIYANTO
 NIM: 2205101118
